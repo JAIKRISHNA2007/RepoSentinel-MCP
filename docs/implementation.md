@@ -13,6 +13,8 @@
 3. Initial Chromium launch failed because the browser binary was not installed at `/usr/lib/chromium/chromium`. A first browser installation failed due a download reset. Recovered Chromium through an available package registry; captured seven real browser screenshots from the included SDK-based MCP client.
 4. Inspector CLI discovery succeeded, but initial tool calls used its default sanitized child-process environment and analyzed the wrong directory. Added explicit `--repo` startup option, then confirmed four independent tool calls with `isError: false`. The installed SDK emitted a dependency-level Pydantic settings warning on startup; it did not prevent any protocol call or test.
 
+5. During local Windows testing, `pip` initially installed MCP into a different Python environment. Using `python -m pip install -r requirements.txt` resolved the import error. The direct Git analyzer worked, but the Git-history MCP call stalled. Redirecting Git subprocess stdin to `subprocess.DEVNULL` isolated it from MCP stdio; the Git-history MCP call then completed successfully on Windows. All 34 automated tests also passed on the development environment after this change. The precise underlying hang mechanism was not independently proven.
+
 ## Testing methodology
 - Analyzer tests use temporary reproducible Git fixtures and targeted edge cases (relative/absolute imports, cycles, path rejection, malformed syntax, symlinks, manifest redaction, no code execution, limits, no Git history).
 - Integration test spawns the actual MCP server process, initializes protocol session, lists seven tools, two resources and two prompts, executes all tools, checks a second impact depth, rejects invalid input, reads both resources, and retrieves both prompts.

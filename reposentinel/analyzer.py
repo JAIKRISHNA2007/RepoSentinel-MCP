@@ -216,7 +216,7 @@ class Repository:
             if key in {'GIT_DIR','GIT_WORK_TREE','GIT_INDEX_FILE','GIT_COMMON_DIR','GIT_NAMESPACE','GIT_OBJECT_DIRECTORY','GIT_ALTERNATE_OBJECT_DIRECTORIES'} or key.startswith('GIT_CONFIG_KEY_') or key.startswith('GIT_CONFIG_VALUE_') or key in {'GIT_CONFIG_COUNT','GIT_CONFIG_PARAMETERS'}:
                 env.pop(key, None)
         try:
-            proc = subprocess.run(['git', '-c', 'core.hooksPath=' + os.devnull, '-c', 'core.fsmonitor=false', '-C', str(self.root), *args], capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=15, env=env)
+            proc = subprocess.run(['git', '-c', 'core.hooksPath=' + os.devnull, '-c', 'core.fsmonitor=false', '-C', str(self.root), *args], stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=15, env=env)
         except FileNotFoundError as exc:
             raise AuditError('Git executable not found; install Git to analyze history.') from exc
         except subprocess.TimeoutExpired as exc:
