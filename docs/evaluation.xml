@@ -1,0 +1,12 @@
+<evaluation>
+  <qa_pair><question>In the fictional shop repository, determine how many total potential dependents could be affected if shop/auth.py changes and confirm direct dependents separately. Return total.</question><answer>4</answer></qa_pair>
+  <qa_pair><question>Find the direct and transitive imports affected by changing shop/auth.py and identify the farthest suggested test. Return its path.</question><answer>tests/test_routes.py</answer></qa_pair>
+  <qa_pair><question>Identify the function with a mutable default argument, verify its file from the audit, and return the file.</question><answer>shop/inventory.py</answer></qa_pair>
+  <qa_pair><question>Find the file with unusually high approximate branching complexity and compare its test mapping. Return the complexity metric.</question><answer>7</answer></qa_pair>
+  <qa_pair><question>Using Git hotspots and import graph, identify how many commits touched shop/auth.py.</question><answer>2</answer></qa_pair>
+  <qa_pair><question>Review repository inventory and test mapping to determine the number of unmapped production modules.</question><answer>3</answer></qa_pair>
+  <qa_pair><question>Check the internal dependency graph and repository summary. Return the number of internal import edges.</question><answer>5</answer></qa_pair>
+  <qa_pair><question>Trace change impact for shop/inventory.py and identify its dependent production module. Return the file.</question><answer>shop/payments.py</answer></qa_pair>
+  <qa_pair><question>Compare the depth 1 and default impact analyses for shop/auth.py. Return the count at depth 1.</question><answer>2</answer></qa_pair>
+  <qa_pair><question>Compare the count of statically mapped modules against the number of actual Python test files. Return the mapped module count.</question><answer>2</answer></qa_pair>
+</evaluation>

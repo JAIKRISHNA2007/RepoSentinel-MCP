@@ -1,0 +1,58 @@
+test_absolute_import (test_analyzer.AnalyzerTests.test_absolute_import) ... ok
+test_absolute_path (test_analyzer.AnalyzerTests.test_absolute_path) ... ok
+test_bad_depth (test_analyzer.AnalyzerTests.test_bad_depth) ... ok
+test_bad_limit (test_analyzer.AnalyzerTests.test_bad_limit) ... ok
+test_complexity (test_analyzer.AnalyzerTests.test_complexity) ... ok
+test_cycle (test_analyzer.AnalyzerTests.test_cycle) ... ok
+test_dependency_chain (test_analyzer.AnalyzerTests.test_dependency_chain) ... ok
+test_depth (test_analyzer.AnalyzerTests.test_depth) ... ok
+test_direct_impact (test_analyzer.AnalyzerTests.test_direct_impact) ... ok
+test_escape (test_analyzer.AnalyzerTests.test_escape) ... ok
+test_history (test_analyzer.AnalyzerTests.test_history) ... ok
+test_history_limit (test_analyzer.AnalyzerTests.test_history_limit) ... ok
+test_hotspots (test_analyzer.AnalyzerTests.test_hotspots) ... ok
+test_import_edges (test_analyzer.AnalyzerTests.test_import_edges) ... ok
+test_inventory (test_analyzer.AnalyzerTests.test_inventory) ... ok
+test_inventory_limit (test_analyzer.AnalyzerTests.test_inventory_limit) ... ok
+test_issue_limit (test_analyzer.AnalyzerTests.test_issue_limit) ... ok
+test_manifest_redaction (test_analyzer.AnalyzerTests.test_manifest_redaction) ... ok
+test_mutable_default (test_analyzer.AnalyzerTests.test_mutable_default) ... ok
+test_no_code_execution (test_analyzer.AnalyzerTests.test_no_code_execution) ... ok
+test_no_git (test_analyzer.AnalyzerTests.test_no_git) ... ok
+test_relative_import (test_analyzer.AnalyzerTests.test_relative_import) ... ok
+test_relevant_tests (test_analyzer.AnalyzerTests.test_relevant_tests) ... ok
+test_report (test_analyzer.AnalyzerTests.test_report) ... ok
+test_src_layout (test_analyzer.AnalyzerTests.test_src_layout) ... ok
+test_static_mapping (test_analyzer.AnalyzerTests.test_static_mapping) ... ok
+test_symlink (test_analyzer.AnalyzerTests.test_symlink) ... ok
+test_syntax_error (test_analyzer.AnalyzerTests.test_syntax_error) ... ok
+test_test_file_count (test_analyzer.AnalyzerTests.test_test_file_count) ... ok
+test_test_gaps (test_analyzer.AnalyzerTests.test_test_gaps) ... ok
+test_transitive_impact (test_analyzer.AnalyzerTests.test_transitive_impact) ... ok
+test_unknown_path (test_analyzer.AnalyzerTests.test_unknown_path) ... ok
+test_windows_path_escape (test_analyzer.AnalyzerTests.test_windows_path_escape) ... ok
+test_full_protocol_lifecycle (test_protocol.ProtocolTests.test_full_protocol_lifecycle) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type ListResourcesRequest
+Processing request of type ListPromptsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type ReadResourceRequest
+Processing request of type ReadResourceRequest
+Processing request of type GetPromptRequest
+Processing request of type GetPromptRequest
+ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 2.171s
+
+OK

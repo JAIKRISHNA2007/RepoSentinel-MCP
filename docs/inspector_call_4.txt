@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"commits_examined\": 2,\n  \"hotspots\": [\n    {\n      \"file\": \"shop/auth.py\",\n      \"commits_touched\": 1\n    },\n    {\n      \"file\": \"shop/routes.py\",\n      \"commits_touched\": 1\n    }\n  ],\n  \"scope\": \"Recent commits reachable from HEAD; rename tracking disabled, merge changes may be undercounted.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "commits_examined": 2,
+    "hotspots": [
+      {
+        "file": "shop/auth.py",
+        "commits_touched": 1
+      },
+      {
+        "file": "shop/routes.py",
+        "commits_touched": 1
+      }
+    ],
+    "scope": "Recent commits reachable from HEAD; rename tracking disabled, merge changes may be undercounted."
+  },
+  "isError": false
+}

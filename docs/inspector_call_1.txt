@@ -1,0 +1,94 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"changed_file\": \"shop/auth.py\",\n  \"potential_dependents\": 4,\n  \"direct_dependents\": 2,\n  \"affected\": [\n    {\n      \"file\": \"shop/users.py\",\n      \"distance\": 1,\n      \"dependency_chain\": [\n        \"shop/users.py\",\n        \"shop/auth.py\"\n      ],\n      \"is_test\": false\n    },\n    {\n      \"file\": \"tests/test_auth.py\",\n      \"distance\": 1,\n      \"dependency_chain\": [\n        \"tests/test_auth.py\",\n        \"shop/auth.py\"\n      ],\n      \"is_test\": true\n    },\n    {\n      \"file\": \"shop/routes.py\",\n      \"distance\": 2,\n      \"dependency_chain\": [\n        \"shop/routes.py\",\n        \"shop/users.py\",\n        \"shop/auth.py\"\n      ],\n      \"is_test\": false\n    },\n    {\n      \"file\": \"tests/test_routes.py\",\n      \"distance\": 3,\n      \"dependency_chain\": [\n        \"tests/test_routes.py\",\n        \"shop/routes.py\",\n        \"shop/users.py\",\n        \"shop/auth.py\"\n      ],\n      \"is_test\": true\n    }\n  ],\n  \"suggested_tests\": [\n    \"tests/test_auth.py\",\n    \"tests/test_routes.py\"\n  ],\n  \"evidence\": [\n    {\n      \"importer\": \"shop/routes.py\",\n      \"dependency\": \"shop/users.py\",\n      \"line\": 1,\n      \"import\": \"shop.users.get_user\"\n    },\n    {\n      \"importer\": \"shop/users.py\",\n      \"dependency\": \"shop/auth.py\",\n      \"line\": 1,\n      \"import\": \"shop.auth.verify_user\"\n    },\n    {\n      \"importer\": \"tests/test_auth.py\",\n      \"dependency\": \"shop/auth.py\",\n      \"line\": 1,\n      \"import\": \"shop.auth.verify_user\"\n    },\n    {\n      \"importer\": \"tests/test_routes.py\",\n      \"dependency\": \"shop/routes.py\",\n      \"line\": 1,\n      \"import\": \"shop.routes.user_route\"\n    }\n  ],\n  \"truncated\": false,\n  \"depth_limit\": 5,\n  \"scan_limited\": false,\n  \"limitation\": \"Reverse static-import reachability suggests potential file-level impact, not proven runtime or symbol-level impact.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "changed_file": "shop/auth.py",
+    "potential_dependents": 4,
+    "direct_dependents": 2,
+    "affected": [
+      {
+        "file": "shop/users.py",
+        "distance": 1,
+        "dependency_chain": [
+          "shop/users.py",
+          "shop/auth.py"
+        ],
+        "is_test": false
+      },
+      {
+        "file": "tests/test_auth.py",
+        "distance": 1,
+        "dependency_chain": [
+          "tests/test_auth.py",
+          "shop/auth.py"
+        ],
+        "is_test": true
+      },
+      {
+        "file": "shop/routes.py",
+        "distance": 2,
+        "dependency_chain": [
+          "shop/routes.py",
+          "shop/users.py",
+          "shop/auth.py"
+        ],
+        "is_test": false
+      },
+      {
+        "file": "tests/test_routes.py",
+        "distance": 3,
+        "dependency_chain": [
+          "tests/test_routes.py",
+          "shop/routes.py",
+          "shop/users.py",
+          "shop/auth.py"
+        ],
+        "is_test": true
+      }
+    ],
+    "suggested_tests": [
+      "tests/test_auth.py",
+      "tests/test_routes.py"
+    ],
+    "evidence": [
+      {
+        "importer": "shop/routes.py",
+        "dependency": "shop/users.py",
+        "line": 1,
+        "import": "shop.users.get_user"
+      },
+      {
+        "importer": "shop/users.py",
+        "dependency": "shop/auth.py",
+        "line": 1,
+        "import": "shop.auth.verify_user"
+      },
+      {
+        "importer": "tests/test_auth.py",
+        "dependency": "shop/auth.py",
+        "line": 1,
+        "import": "shop.auth.verify_user"
+      },
+      {
+        "importer": "tests/test_routes.py",
+        "dependency": "shop/routes.py",
+        "line": 1,
+        "import": "shop.routes.user_route"
+      }
+    ],
+    "truncated": false,
+    "depth_limit": 5,
+    "scan_limited": false,
+    "limitation": "Reverse static-import reachability suggests potential file-level impact, not proven runtime or symbol-level impact."
+  },
+  "isError": false
+}

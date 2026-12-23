@@ -1,0 +1,41 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"total_findings\": 2,\n  \"findings\": [\n    {\n      \"file\": \"shop/inventory.py\",\n      \"line\": 1,\n      \"rule\": \"MUTABLE_DEFAULT\",\n      \"severity\": \"warning\",\n      \"detail\": \"reserve_item: mutable default argument\"\n    },\n    {\n      \"file\": \"shop/payments.py\",\n      \"line\": 3,\n      \"rule\": \"COMPLEX_FUNCTION\",\n      \"severity\": \"warning\",\n      \"detail\": \"choose_payment: approximate branching complexity 7\",\n      \"metric\": 7\n    }\n  ],\n  \"truncated\": false,\n  \"rule_counts\": {\n    \"MUTABLE_DEFAULT\": 1,\n    \"COMPLEX_FUNCTION\": 1\n  },\n  \"scan_limited\": false,\n  \"limitation\": \"Heuristics, not a complete security scan. Review each finding in context.\"\n}"
+    }
+  ],
+  "structuredContent": {
+    "total_findings": 2,
+    "findings": [
+      {
+        "file": "shop/inventory.py",
+        "line": 1,
+        "rule": "MUTABLE_DEFAULT",
+        "severity": "warning",
+        "detail": "reserve_item: mutable default argument"
+      },
+      {
+        "file": "shop/payments.py",
+        "line": 3,
+        "rule": "COMPLEX_FUNCTION",
+        "severity": "warning",
+        "detail": "choose_payment: approximate branching complexity 7",
+        "metric": 7
+      }
+    ],
+    "truncated": false,
+    "rule_counts": {
+      "MUTABLE_DEFAULT": 1,
+      "COMPLEX_FUNCTION": 1
+    },
+    "scan_limited": false,
+    "limitation": "Heuristics, not a complete security scan. Review each finding in context."
+  },
+  "isError": false
+}

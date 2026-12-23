@@ -1,0 +1,237 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+{
+  "tools": [
+    {
+      "name": "analyze_repository",
+      "description": "Inventory the configured local repository: Python files, lines, test files and parse/scan limits.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "default": 100,
+            "description": "Maximum returned result rows (1–250).",
+            "maximum": 250,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "analyze_repositoryArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "analyze_repositoryDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "analyze_dependencies",
+      "description": "Map resolved internal Python import edges with source line evidence; list unresolved import roots and declared package names.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "default": 100,
+            "description": "Maximum returned result rows (1–250).",
+            "maximum": 250,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "analyze_dependenciesArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "analyze_dependenciesDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "detect_code_issues",
+      "description": "Find parse failures, high approximate branching complexity, long functions, mutable defaults, bare except and direct eval/exec calls. Review findings manually.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "default": 100,
+            "description": "Maximum returned result rows (1–250).",
+            "maximum": 250,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "detect_code_issuesArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "detect_code_issuesDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "analyze_git_history",
+      "description": "Count files touched in recent committed Git history; identify high-change hotspots without exposing authors or commit messages.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "commits": {
+            "default": 100,
+            "description": "Recent commits reachable from HEAD (1–500).",
+            "maximum": 500,
+            "minimum": 1,
+            "title": "Commits",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 30,
+            "description": "Maximum hotspot results.",
+            "maximum": 100,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "analyze_git_historyArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "analyze_git_historyDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "analyze_change_impact",
+      "description": "Find potential direct and transitive import dependents of a Python file and evidence chains; suggest affected tests. No source code executes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "description": "Repository-relative Python path, e.g. shop/auth.py.",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Path",
+            "type": "string"
+          },
+          "depth": {
+            "default": 5,
+            "description": "Maximum reverse-import traversal depth.",
+            "maximum": 20,
+            "minimum": 1,
+            "title": "Depth",
+            "type": "integer"
+          },
+          "limit": {
+            "default": 100,
+            "description": "Maximum returned result rows (1–250).",
+            "maximum": 250,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "title": "analyze_change_impactArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "analyze_change_impactDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "analyze_test_gaps",
+      "description": "Map Python modules to likely tests by direct imports and naming conventions. This is static test mapping, not measured coverage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "default": 100,
+            "description": "Maximum returned result rows (1–250).",
+            "maximum": 250,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "analyze_test_gapsArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "analyze_test_gapsDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "generate_audit_report",
+      "description": "Combine inventory, dependencies, heuristics, static test mapping and Git hotspots into a prioritized evidence-based report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "default": 20,
+            "description": "Maximum result rows per report section.",
+            "maximum": 50,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "title": "generate_audit_reportArguments"
+      },
+      "outputSchema": {
+        "type": "object",
+        "additionalProperties": true,
+        "title": "generate_audit_reportDictOutput"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
